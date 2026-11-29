@@ -41,4 +41,19 @@ SELECT
 
 FROM transactions;
 
+-- Example 4: Transaction Classification Using BETWEEN
+
+SELECT
+    transaction_id, fund_id, transaction_type, amount,
+
+    CASE
+		WHEN amount < 1000 THEN 'Very Small Transaction'
+        WHEN  amount between 1000 and 6500 THEN 'Small transaction'
+        WHEN amount between 6501 and 13000 THEN 'Medium transaction'
+        ELSE  'Large transaction'
+	END AS Transaction_category
+
+FROM transactions;
+
+
 
