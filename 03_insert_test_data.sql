@@ -12,7 +12,7 @@ values
 (1, '2026-09-04', 'SELL', 1000.00),
 (1, '2026-09-07', 'BUY', 3400.00),
 (1, '2026-09-11', 'BUY', 3500.00),
-(1, '2026-09-15', 'SELL', 20000.00),
+(1, '2026-09-15', 'SELL', 20000.00);
 
 insert into transactions (fund_id, transaction_date, transaction_type, amount)
 values 
